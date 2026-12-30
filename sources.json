@@ -351,7 +351,7 @@
   "liveSources": [
     {
       "name": "IPTV 直播（自动镜像·点开即看）",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/13112557456/lys-libretv/main/live.m3u",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/bllysue/lys-libretv/main/live.m3u",
       "epg": "http://epg.51zmt.top:8000/e.xml"
     }
   ]
