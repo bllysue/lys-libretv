@@ -18,7 +18,7 @@ permissions:
 
 env:
   # 直播源镜像地址：构建时写进订阅的 liveSources（走 ghproxy 代理 GitHub raw）
-  LIVE_MIRROR_URL: "https://ghproxy.net/https://raw.githubusercontent.com/13112557456/lys-libretv/main/live.m3u"
+  LIVE_MIRROR_URL: "https://ghproxy.net/https://raw.githubusercontent.com/bllysue/lys-libretv/main/live.m3u"
   # 节目单（EPG）：51zmt
   LIVE_EPG: "http://epg.51zmt.top:8000/e.xml"
 
