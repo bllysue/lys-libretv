@@ -12,13 +12,13 @@ LibreTV 源列表自动构建：由 GitHub Actions 每天定时运行，拉取�
 ## 订阅地址
 
 ```
-https://raw.githubusercontent.com/13112557456/lys-libretv/main/sources.json
+https://raw.githubusercontent.com/bllysue/lys-libretv/main/sources.json
 ```
 
 国内 raw 不通时换 jsDelivr CDN：
 
 ```
-https://cdn.jsdelivr.net/gh/13112557456/lys-libretv@main/sources.json
+https://cdn.jsdelivr.net/gh/bllysue/lys-libretv@main/sources.json
 ```
 
 在 LibreTV「设置 → 源管理 → 数据源订阅」填入即可，首次导入后超过 24 小时会自动刷新。
