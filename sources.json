@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-30 13:08 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-30 13:36 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -43,6 +43,11 @@
       "isAdult": false
     },
     {
+      "name": "无尽",
+      "url": "https://api.wujinapi.me/api.php/provide/vod/",
+      "isAdult": false
+    },
+    {
       "name": "无尽资源②",
       "url": "https://api.wujinapi.cc/api.php/provide/vod",
       "isAdult": false
@@ -55,11 +60,6 @@
     {
       "name": "🎬无尽",
       "url": "https://api.wujinapi.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "无尽",
-      "url": "https://api.wujinapi.me/api.php/provide/vod/",
       "isAdult": false
     },
     {
@@ -258,6 +258,11 @@
       "isAdult": false
     },
     {
+      "name": "百度云",
+      "url": "https://api.apibdzy.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "量子資源",
       "url": "http://cj.lziapi.com/api.php/provide/vod/from/lzm3u8",
       "isAdult": false
@@ -284,12 +289,12 @@
     },
     {
       "name": "🎬量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "url": "https://cj.lzcaiji.com/api.php/provide/vod",
       "isAdult": false
     },
     {
       "name": "🎬量子",
-      "url": "https://cj.lzcaiji.com/api.php/provide/vod",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
